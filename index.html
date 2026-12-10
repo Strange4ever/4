@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>كل سنة وانتم بخير 🎄</title>
+<meta name="claude:search" content="موقع تهنئة بالكريسماس بالعربي المصري. فيه رسالة شكر وأمنيات، وموسيقى كريسماس في الخلفية، وثلج بيتساقط، وعجلة دائرية ثلاثية الأبعاد بتلف بصور حسابات الأصحاب وتحت كل صورة كلمة عنه. فيه خانة بحث وزرار مفاجأة. الألوان أخضر غامق وذهبي وأحمر.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="snow" aria-hidden="true"></canvas><canvas id="conf" aria-hidden="true"></canvas>
+<div id="gate" role="dialog" aria-modal="true" aria-label="ادخل الموقع"><div class="gbox"><div class="gtree" aria-hidden="true">🎄</div><h2>عندي ليكم هدية</h2><p>دوس عشان تفتح الموقع وتسمع الموسيقى</p><button class="b1" id="open">🎁 افتح الهدية</button></div></div>
+<div class="top"><button class="mus" id="mus" aria-pressed="false">🔇 شغّل الموسيقى</button></div>
+<main>
+<header class="hero">
+  <div class="lights" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <h1>كل سنة وانتم بخير</h1>
+  <p class="msg">شكرًا إننا اتكلمنا مع بعض السنة دي. أتمنى لكم حياة سعيدة، وإنكم تحققوا أهدافكم وكل اللي بتحلموا بيه. وجودكم في حياتي فرق معايا كتير.</p>
+  <div class="btns">
+    <button class="b1" id="surp">🎁 اضغط هنا</button>
+    <button class="b2" id="go">👥 مين هم أصحابي؟</button>
+  </div>
+</header>
+<section class="sec" id="friends">
+  <div class="bar"><h2>أصحابي</h2><input id="q" type="search" placeholder="دوّر على كلمة…" aria-label="بحث"></div>
+  <div class="stage" id="stage"><div class="ring" id="ring"></div></div>
+  <div class="nav"><button id="nx" aria-label="التالي">›</button><span class="num" id="num" dir="ltr"></span><button id="pv" aria-label="السابق">‹</button></div>
+</section>
+<div class="endw"><div class="end" id="end"></div></div>
+</main>
+<footer>كريسماس سعيد 🎄 ٢٠٢٦</footer>
+<div id="modal" role="dialog" aria-modal="true" aria-labelledby="mt">
+  <div class="box"><h3 id="mt">كريسماس سعيد!</h3>
+  <p>شكرًا إنك جزء من سنتي. أتمنى لك حياة سعيدة وإنك تحقق كل أهدافك، والسنة الجاية تكون أحلى من اللي فاتت.</p>
+  <button class="b1" id="x">شكرًا، وانت كمان ❤️</button></div>
+</div>
+<script src="main.js"></script>
+</body>
+</html>
